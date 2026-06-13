@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+
+ 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秦凡果果有限公司 - 水果品类</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+
+
+ 
+        body{
+            background: url(https://images.unsplash.com/photo-1574318309134-515056265cd5) center/cover no-repeat fixed;
+            color:#333;
+        }
+        .nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:rgba(255,255,255,0.95);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 5%;
+            z-index:999;
+            box-shadow:0 4px 20px rgba(0,0,0,0.06);
+        }
+        .logo{font-size:22px;font-weight:bold;color:#f37c21;}
+        .nav a{
+            text-decoration:none;
+            color:#444;
+            margin:0 12px;
+            font-size:15px;
+            transition:0.3s;
+        }
+        .nav a:hover,.nav a.active{color:#f37c21;}
+        .container{
+            max-width:1200px;
+            margin:100px auto 50px;
+            padding:0 20px;
+        }
+        .title{
+            text-align:center;
+            margin-bottom:50px;
+            background:rgba(255,255,255,0.88);
+            padding:20px;
+            border-radius:12px;
+        }
+        .title h2{font-size:32px;color:#222;margin-bottom:10px;}
+        .fruit-list{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+        .fruit-card{
+            border-radius:16px;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08);
+            transition:transform 0.3s ease;
+            overflow:hidden;
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+        }
+        .fruit-card:hover{transform:translateY(-6px);}
+        /* 背景图在上，完全不透明 */
+        .fruit-bg{
+            width:100%;
+            height:240px;
+            display:block;
+        }
+        /* 文字区域在下，纯色不透明 */
+        .fruit-desc{
+            padding:25px;
+            background:#ffffff;
+        }
+        .fruit-desc h3{
+            font-size:22px;
+            color:#222;
+            margin-bottom:8px;
+        }
+        .price{
+            font-size:18px;
+            color:#e53935;
+            font-weight:bold;
+            margin-bottom:12px;
+        }
+        .fruit-desc p{
+            line-height:1.8;
+            color:#555;
+            font-size:15px;
+        }
+        .footer{
+            text-align:center;
+            padding:25px;
+            background:#222;
+            color:#ccc;
+            font-size:14px;
+        }
+        /* 六个卡片独立背景图 */
+       .card1{background-image: url(https://img95.699pic.com/element/40031/5495.png_300.png);}
+        .card2{background-image: url(https://ts1.tc.mm.bing.net/th/id/OIP-C.ISMXYjc4ko8UbNWh7kaqbwHaLI?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3);}
+        .card3{background-image: url(https://img95.699pic.com/photo/60015/4981.jpg_wh300.jpg!/fh/300/quality/90);}
+        .card4{background-image: url(https://ts1.tc.mm.bing.net/th/id/OIP-C.msEya9Qi72BNRU4V6ZMslAHaFb?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3);}
+        .card5{background-image: url(https://pic.nximg.cn/file/20210302/30607871_205459509081_2.jpg);}
+        .card6{background-image: url(https://ts2.tc.mm.bing.net/th/id/OIP-C.Q9AUHNciedxcALkWWF-z7gHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3);}
+    </style>
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">果果有限公司</div>
+        <div class="nav-menu">
+            <a href=" ">首页</a >
+            <a href="products.html" class="active">水果品类</a >
+            <a href="history.html">公司历程</a >
+            <a href="team.html">团队风采</a >
+            <a href="service.html">服务体系</a >
+            <a href="reviews.html">客户评价</a >
+            <a href="contact.html">联系我们</a >
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="title">
+            <h2>精选鲜果 · 切盘 · 沙冰</h2>
+            <p>明码标价，新鲜实惠，品质保障</p >
+        </div>
+
+        <div class="fruit-list">
+            <div class="fruit-card card1">
+                <div class="fruit-bg"></div>
+                <div class="fruit-desc">
+                    <h3>台农芒果</h3>
+                    <div class="price">¥12.8 / 斤</div>
+                    <p>海南产地直供，果肉金黄细腻，果核极薄，果香浓郁多汁，营养丰富。</p >
+                </div>
+            </div>
+            <div class="fruit-card card2">
+                <div class="fruit-bg"></div>
+                <div class="fruit-desc">
+                    <h3>奶油草莓</h3>
+                    <div class="price">¥25.8 / 盒</div>
+                    <p>红颜优质品种，果肉软嫩自带奶香，酸甜适口，生态种植无催熟。</p >
+                </div>
+            </div>
+            <div class="fruit-card card3">
+                <div class="fruit-bg"></div>
+                <div class="fruit-desc">
+                    <h3>麒麟西瓜</h3>
+                    <div class="price">¥3.9 / 斤</div>
+                    <p>沙地种植精品西瓜，皮薄瓤红，沙脆清甜，无籽易食，夏日解暑首选。</p >
+                </div>
+            </div>
+            <div class="fruit-card card4">
+                <div class="fruit-bg"></div>
+                <div class="fruit-desc">
+                    <h3>阳光玫瑰葡萄</h3>
+                    <div class="price">¥28.8 / 斤</div>
+                    <p>高端鲜果，果粒饱满脆嫩，带有淡淡玫瑰香气，甜度高，口感清爽。</p >
+                </div>
+            </div>
+            <div class="fruit-card card5">
+                <div class="fruit-bg"></div>
+                <div class="fruit-desc">
+                    <h3>鲜甜脐橙</h3>
+                    <div class="price">¥6.8 / 斤</div>
+                    <p>果肉饱满多汁，果皮易剥，富含维C，口感酸甜均衡，日常养生鲜果。</p >
+                </div>
+            </div>
+            <div class="fruit-card card6">
+                <div class="fruit-bg"></div>
+                <div class="fruit-desc">
+                    <h3>综合水果切盘</h3>
+                    <div class="price">¥22.8 / 份</div>
+                    <p>多种新鲜水果科学搭配，现点现切，摆盘精致，聚餐、下午茶优选。</p >
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+   
+ <div class="back-home">
+            <a href="index.html">返回首页</a >
+        </div>
+
+
+
+
+
+
+
+    <div class="footer">
+        © 2026 秦凡果果有限公司 版权所有
+    </div>
+</body>
+</html>
+
+

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秦凡果果有限公司 - 团队风采</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url(https://images.unsplash.com/photo-1574318309134-515056265cd5) center/cover no-repeat fixed;
+            color:#333;
+        }
+        .nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:rgba(255,255,255,0.95);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 5%;
+            z-index:999;
+            box-shadow:0 4px 20px rgba(0,0,0,0.06);
+        }
+        .logo{font-size:22px;font-weight:bold;color:#f37c21;}
+        .nav a{
+            text-decoration:none;
+            color:#444;
+            margin:0 12px;
+            font-size:15px;
+            transition:0.3s;
+        }
+        .nav a:hover,.nav a.active{color:#f37c21;}
+        .container{
+            max-width:1200px;
+            margin:100px auto 50px;
+            padding:0 20px;
+        }
+        .title{
+            text-align:center;
+            margin-bottom:50px;
+            background:rgba(255,255,255,0.88);
+            padding:20px;
+            border-radius:12px;
+        }
+        .title h2{font-size:32px;color:#222;margin-bottom:10px;}
+        .team-list{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+        .team-card{
+            border-radius:16px;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08);
+            transition:transform 0.3s ease;
+            overflow:hidden;
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+        }
+        .team-card:hover{transform:translateY(-6px);}
+        .team-bg{
+            width:100%;
+            height:240px;
+            display:block;
+        }
+        .team-desc{
+            padding:25px;
+            background:#ffffff;
+        }
+        .team-desc h3{
+            font-size:22px;
+            color:#222;
+            margin-bottom:8px;
+        }
+        .team-desc p{
+            line-height:1.8;
+            color:#555;
+            font-size:15px;
+        }
+        .footer{
+            text-align:center;
+            padding:25px;
+            background:#222;
+            color:#ccc;
+            font-size:14px;
+        }
+        /* 每个成员独立背景图 不透明 */
+        .team1{background-image: url(https://ts4.tc.mm.bing.net/th/id/OIP-C._YZGCGkTZP2Ij0MlIixaIQHaGf?cb=thfvnextfalcon2&w=635&h=557&rs=1&pid=ImgDetMain&o=7&rm=3);}
+        .team2{background-image: url(https://images.unsplash.com/photo-1560250097-0b93528c311a);}
+        .team3{background-image: url(https://images.unsplash.com/photo-1573496359142-b8d87734a5a2);}
+        .team4{background-image: url(https://images.unsplash.com/photo-1519085360753-af0119f7cbe7);}
+        .team5{background-image: url(https://ts3.tc.mm.bing.net/th/id/OIP-C.GywHi3I68u42figIDYkQ2wHaLk?cb=thfvnextfalcon2&w=570&h=890&rs=1&pid=ImgDetMain&o=7&rm=3);}
+        .team6{background-image: url(https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d);}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">果果有限公司</div>
+        <div class="nav-menu">
+            <a href=" ">首页</a >
+            <a href="products.html">水果品类</a >
+            <a href="history.html">公司历程</a >
+            <a href="team.html" class="active">团队风采</a >
+            <a href="service.html">服务体系</a >
+            <a href="reviews.html">客户评价</a >
+            <a href="contact.html">联系我们</a >
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="title">
+            <h2>团队风采</h2>
+            <p>专业团队，用心服务</p >
+        </div>
+
+        <div class="team-list">
+            <div class="team-card team1">
+                <div class="team-bg"></div>
+                <div class="team-desc">
+                    <h3>团队负责人</h3>
+                    <p>拥有多年行业管理经验，统筹整体运营，带领团队稳步发展。</p >
+                </div>
+            </div>
+            <div class="team-card team2">
+                <div class="team-bg"></div>
+                <div class="team-desc">
+                    <h3>市场专员</h3>
+                    <p>专注市场拓展与品牌推广，善于挖掘客户需求，提升品牌影响力。</p >
+                </div>
+            </div>
+            <div class="team-card team3">
+                <div class="team-bg"></div>
+                <div class="team-desc">
+                    <h3>运营主管</h3>
+                    <p>负责日常运营管理，优化服务流程，保障业务高效运转。</p >
+                </div>
+            </div>
+            <div class="team-card team4">
+                <div class="team-bg"></div>
+                <div class="team-desc">
+                    <h3>销售顾问</h3>
+                    <p>热情专业，耐心解答客户问题，为每一位客户提供优质服务。</p >
+                </div>
+            </div>
+            <div class="team-card team5">
+                <div class="team-bg"></div>
+                <div class="team-desc">
+                    <h3>质检人员</h3>
+                    <p>严格把控产品品质，层层检验，坚守品质底线。</p >
+                </div>
+            </div>
+            <div class="team-card team6">
+                <div class="team-bg"></div>
+                <div class="team-desc">
+                    <h3>后勤保障</h3>
+                    <p>做好后勤支持工作，为团队运转提供坚实保障。</p >
+                </div>
+
+                  <div class="back-home">
+            <a href="index.html">返回首页</a >
+        </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 秦凡果果有限公司 版权所有
+    </div>
+</body>
+</html>

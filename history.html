@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秦凡果果有限公司 - 公司历程</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background:url(https://images.unsplash.com/photo-1550258987-190a2d41a8ba) center/cover no-repeat fixed;
+            color:#333;
+        }
+        .nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(8px);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 5%;
+            z-index:999;
+            box-shadow:0 2px 12px rgba(0,0,0,0.06);
+        }
+        .logo{font-size:22px;font-weight:bold;color:#f37c21;}
+        .nav a{
+            text-decoration:none;
+            color:#444;
+            margin:0 12px;
+            font-size:15px;
+            transition:0.3s;
+        }
+        .nav a:hover,.nav a.active{color:#f37c21;}
+        .container{
+            max-width:900px;
+            margin:100px auto 50px;
+            padding:0 20px;
+        }
+        .title{
+            text-align:center;
+            margin-bottom:60px;
+            background:rgba(255,255,255,0.85);
+            padding:20px;
+            border-radius:12px;
+        }
+        .title h2{font-size:32px;color:#222;margin-bottom:10px;}
+        .timeline{
+            background:rgba(255,255,255,0.85);
+            padding:30px;
+            border-radius:16px;
+            border-left:3px solid #f37c21;
+        }
+        .timeline-item{
+            margin-bottom:40px;
+            position:relative;
+            padding-left:20px;
+        }
+        .timeline-item::before{
+            content:"";
+            position:absolute;
+            left:-39px;
+            top:4px;
+            width:16px;
+            height:16px;
+            border-radius:50%;
+            background:#f37c21;
+            border:3px solid #fff;
+        }
+        .timeline-item h3{
+            font-size:20px;
+            color:#f37c21;
+            margin-bottom:8px;
+        }
+        .timeline-item p{
+            line-height:1.8;
+            color:#555;
+        }
+        .footer{
+            text-align:center;
+            padding:25px;
+            background:#222;
+            color:#ccc;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">果果有限公司</div>
+        <div class="nav-menu">
+            <a href=" ">首页</a >
+            <a href="products.html">水果品类</a >
+            <a href="history.html" class="active">公司历程</a >
+            <a href="team.html">团队风采</a >
+            <a href="service.html">服务体系</a >
+            <a href="reviews.html">客户评价</a >
+            <a href="contact.html">联系我们</a >
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="title">
+            <h2>企业发展历程</h2>
+            <p>坚守初心，稳步前行，打造优质鲜果品牌</p >
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>2018年 品牌创立</h3>
+                <p>果果有限公司正式成立，确立“新鲜、健康、高性价比”的经营理念，开启本地鲜果零售业务。</p >
+            </div>
+            <div class="timeline-item">
+                <h3>2020年 产地直连</h3>
+                <p>与全国多处优质水果产区达成长期合作，搭建从果园到客户的直供链路，缩减中间环节。</p >
+            </div>
+            <div class="timeline-item">
+                <h3>2023年 体系升级</h3>
+                <p>引进专业冷链仓储与智能分拣设备，建立品质溯源体系，全面提升果品储存与配送能力。</p >
+            </div>
+            <div class="timeline-item">
+                <h3>2026年 全域发展</h3>
+                <p>线上线下渠道全面拓展，服务覆盖更广区域，成为口碑优良的综合性鲜果企业。</p >
+            </div>
+
+
+            <div class="back-home">
+            <a href="index.html">返回首页</a >
+        </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 秦凡果果有限公司 版权所有
+    </div>
+</body>
+</html>

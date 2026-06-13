@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秦凡果果有限公司 - 联系我们</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url(https://images.unsplash.com/photo-1504384308090-c894fdcc538d) center/cover no-repeat fixed;
+            color:#333;
+        }
+        .nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:rgba(255,255,255,0.95);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 5%;
+            z-index:999;
+            box-shadow:0 4px 20px rgba(0,0,0,0.06);
+        }
+        .logo{font-size:22px;font-weight:bold;color:#f37c21;}
+        .nav a{
+            text-decoration:none;
+            color:#444;
+            margin:0 12px;
+            font-size:15px;
+            transition:0.3s;
+        }
+        .nav a:hover,.nav a.active{color:#f37c21;}
+        .container{
+            max-width:1200px;
+            margin:100px auto 50px;
+            padding:0 20px;
+        }
+        .title{
+            text-align:center;
+            margin-bottom:50px;
+            background:rgba(255,255,255,0.75);
+            padding:20px;
+            border-radius:12px;
+        }
+        .title h2{font-size:32px;color:#222;margin-bottom:10px;}
+        .content-wrap{
+            display:grid;
+            grid-template-columns: 1fr 1fr;
+            gap:30px;
+        }
+        .contact-info{
+            background:rgba(255,255,255,0.75);
+            padding:35px;
+            border-radius:16px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.08);
+        }
+        .contact-info h3{
+            font-size:24px;
+            margin-bottom:30px;
+            color:#222;
+            border-bottom: 2px solid #f37c21;
+            padding-bottom:10px;
+        }
+        .info-item{
+            display:flex;
+            align-items:center;
+            margin-bottom:25px;
+            font-size:16px;
+        }
+        .info-item i{
+            font-size:22px;
+            color:#f37c21;
+            width:40px;
+            margin-right:15px;
+        }
+        .message-form{
+            background:rgba(255,255,255,0.75);
+            padding:35px;
+            border-radius:16px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.08);
+        }
+        .message-form h3{
+            font-size:24px;
+            margin-bottom:30px;
+            color:#222;
+            border-bottom: 2px solid #f37c21;
+            padding-bottom:10px;
+        }
+        .form-item{
+            margin-bottom:20px;
+        }
+        .form-item label{
+            display:block;
+            margin-bottom:8px;
+            font-size:15px;
+        }
+        .form-item input,
+        .form-item textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:6px;
+            font-size:15px;
+            background:rgba(255,255,255,0.8);
+        }
+        .form-item textarea{
+            height:140px;
+            resize:none;
+        }
+        .submit-btn{
+            padding:12px 30px;
+            background:#f37c21;
+            color:#fff;
+            border:none;
+            border-radius:6px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+        .submit-btn:hover{
+            background:#e06c00;
+        }
+        .footer{
+            text-align:center;
+            padding:25px;
+            background:#222;
+            color:#ccc;
+            font-size:14px;
+            margin-top:50px;
+        }
+        @media (max-width:768px){
+            .content-wrap{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">果果有限公司</div>
+        <div class="nav-menu">
+            <a href=" ">首页</a >
+            <a href="products.html">水果品类</a >
+            <a href="history.html">公司历程</a >
+            <a href="team.html">团队风采</a >
+            <a href="service.html">服务体系</a >
+            <a href="reviews.html">客户评价</a >
+            <a href="contact.html" class="active">联系我们</a >
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="title">
+            <h2>联系我们</h2>
+            <p>欢迎咨询合作，我们竭诚为您服务</p >
+        </div>
+
+        <div class="content-wrap">
+            <div class="contact-info">
+                <h3>联系方式</h3>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong>公司地址</strong>
+                        <p>贵州省贵阳市白云区商业大道88号鲜果产业园A栋</p >
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <strong>咨询热线</strong>
+                        <p>010-12345678 / 13800138000</p >
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <strong>电子邮箱</strong>
+                        <p>service@fruitcompany.com</p >
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <strong>工作时间</strong>
+                        <p>周一至周日 08:00 - 20:00 全年无休</p >
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-users"></i>
+                    <div>
+                        <strong>合作咨询</strong>
+                        <p>欢迎个人采购、商户加盟、企业团购洽谈</p >
+                    </div>
+                </div>
+            </div>
+
+            <div class="message-form">
+                <form id="msgForm">
+                    <h3>在线留言</h3>
+                    <div class="form-item">
+                        <label for="username">您的姓名</label>
+                        <input type="text" id="username" placeholder="请输入您的姓名" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="tel">联系电话</label>
+                        <input type="tel" id="tel" placeholder="请输入您的手机号码" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="content">留言内容</label>
+                        <textarea id="content" placeholder="请详细填写您的需求、咨询问题、合作意向或建议，我们会第一时间与您联系" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">提交留言</button>
+                </form>
+            </div>
+
+            <div class="back-home">
+            <a href="index.html">返回首页</a >
+        </div>
+        </div>
+    </div>
+
+
+    
+
+    <div class="footer">
+        © 2026 果果有限公司 版权所有
+    </div>
+
+    <script>
+        const form = document.getElementById('msgForm');
+        form.addEventListener('submit',function(e){
+            e.preventDefault();
+            const userName = document.getElementById('username').value.trim();
+            const userTel = document.getElementById('tel').value.trim();
+            const userContent = document.getElementById('content').value.trim();
+
+            if(!userName){
+                alert('请输入您的姓名！');
+                return;
+            }
+            if(!userTel){
+                alert('请输入联系电话！');
+                return;
+            }
+            if(!userContent){
+                alert('请填写留言内容！');
+                return;
+            }
+
+            alert('留言提交成功！我们会尽快与您联系~');
+            form.reset();
+        })
+
+
+    </script>
+</body>
+</html>
+

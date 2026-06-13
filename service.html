@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秦凡果果有限公司 - 服务体系</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url(https://pic.nximg.cn/file/20230530/9629334_132158496108_2.jpg) center/cover no-repeat fixed;
+            color:#333;
+        }
+        .nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            background:rgba(255,255,255,0.95);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 5%;
+            z-index:999;
+            box-shadow:0 4px 20px rgba(0,0,0,0.06);
+        }
+        .logo{font-size:22px;font-weight:bold;color:#f37c21;}
+        .nav a{
+            text-decoration:none;
+            color:#444;
+            margin:0 12px;
+            font-size:15px;
+            transition:0.3s;
+        }
+        .nav a:hover,.nav a.active{color:#f37c21;}
+        .container{
+            max-width:1200px;
+            margin:100px auto 50px;
+            padding:0 20px;
+        }
+        /* 标题栏半透明 */
+        .title{
+            text-align:center;
+            margin-bottom:50px;
+            background:rgba(255,255,255,0.75);
+            padding:20px;
+            border-radius:12px;
+        }
+        .title h2{font-size:32px;color:#222;margin-bottom:10px;}
+        .service-list{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+        /* 内容卡片半透明 */
+        .service-card{
+            background:rgba(255,255,255,0.75);
+            border-radius:16px;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08);
+            padding:30px;
+            transition:transform 0.3s ease;
+        }
+        .service-card:hover{transform:translateY(-6px);}
+        .service-card h3{
+            font-size:22px;
+            color:#222;
+            margin-bottom:15px;
+            border-left:4px solid #f37c21;
+            padding-left:10px;
+        }
+        .service-card p{
+            line-height:1.8;
+            color:#555;
+            font-size:15px;
+            margin-bottom:10px;
+        }
+        .footer{
+            text-align:center;
+            padding:25px;
+            background:#222;
+            color:#ccc;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">果果有限公司</div>
+        <div class="nav-menu">
+            <a href=" ">首页</a >
+            <a href="products.html">水果品类</a >
+            <a href="history.html">公司历程</a >
+            <a href="team.html">团队风采</a >
+            <a href="service.html" class="active">服务体系</a >
+            <a href="reviews.html">客户评价</a >
+            <a href="contact.html">联系我们</a >
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="title">
+            <h2>服务体系</h2>
+            <p>全方位服务保障，用心对待每一位客户</p >
+        </div>
+
+        <div class="service-list">
+            <div class="service-card">
+                <h3>售前咨询服务</h3>
+                <p>专业客服全天候在线，为客户详细介绍各类水果品类、产地特点、口感优势以及定价标准。</p >
+                <p>根据客户采购数量、使用场景、预算需求，一对一量身推荐合适产品，解答各类疑问，消除选购顾虑，让客户轻松做出选择。</p >
+            </div>
+            <div class="service-card">
+                <h3>定制采购服务</h3>
+                <p>支持个人零散采购、商户批量拿货、企业福利采购等多种采购模式，灵活适配不同客户需求。</p >
+                <p>可按照客户要求搭配水果礼盒、组合套餐，自由调整产品种类与数量，同时提供专属采购方案与报价清单，做到透明化交易。</p >
+            </div>
+            <div class="service-card">
+                <h3>品质筛选服务</h3>
+                <p>所有水果出库前经过多道人工与机器双重质检，严格筛选坏果、次果、过熟果实，保证每一份产品品质达标。</p >
+                <p>把控水果新鲜度、果形、色泽等细节，从源头把关品质，让客户收到的每一份水果都新鲜饱满。</p >
+            </div>
+            <div class="service-card">
+                <h3>冷链配送服务</h3>
+                <p>采用专业冷链运输设备，全程控温保鲜，最大程度锁住水果新鲜口感，避免运输途中出现变质、磕碰损坏等问题。</p >
+                <p>覆盖多区域配送范围，合理规划配送路线，缩短运输时长，同时实时跟进物流信息，及时向客户反馈配送进度。</p >
+            </div>
+            <div class="service-card">
+                <h3>售后保障服务</h3>
+                <p>客户签收后如出现水果损坏、品质不符、错发漏发等问题，可第一时间联系售后人员，我们快速响应并核实情况。</p >
+                <p>支持补发、换货、理赔等多种售后处理方式，全力维护客户合法权益，做到问题不拖延、责任不推诿。</p >
+            </div>
+            <div class="service-card">
+                <h3>长期合作维护</h3>
+                <p>针对长期合作商户、企业客户，提供专属优惠政策、优先发货权以及新品优先体验福利。</p >
+                <p>定期回访沟通，收集客户意见与建议，不断优化产品与服务，建立稳定、友好的合作关系，实现互利共赢。</p >
+            </div>
+
+
+            <div class="back-home">
+            <a href="index.html">返回首页</a >
+        </div>
+
+
+        
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 秦凡果果有限公司 版权所有
+    </div>
+</body>
+</html>

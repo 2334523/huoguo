@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>果果有限公司 - 首页</title>
+    <link rel="">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url(https://ts1.tc.mm.bing.net/th/id/R-C.95ac4683cff443118b8a889d02705b8f?rik=s9tJAHHDxGpuMQ&riu=http%3a%2f%2fimg.daimg.com%2fuploads%2fallimg%2f120110%2f3-120110201I2C0.jpg&ehk=cgm%2frAtQXrXSCPEVr9vxzRa6UQUNh4CKDooNx2S6u%2bc%3d&risl=&pid=ImgRaw&r=0) center/cover no-repeat fixed;
+            color:#333;
+        }
+        .nav{
+            position:fixed;
+            top:0;
+            width:100%;
+             background:rgba(255,255,255,0.95);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 5%;
+            z-index:999;
+            box-shadow:0 4px 20px rgba(0,0,0,0.06);
+        }
+        /* Logo 样式：纯色不透明背景，文字LOGO，无需图片 */
+        .logo{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            width: 120px;
+            height: 40px;
+            background: #f37c21;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight:bold;
+            color:#fff;
+        }
+        .nav a{
+            text-decoration:none;
+            color:#444;
+            margin:0 12px;
+            font-size:15px;
+            transition:0.3s;
+        }
+        .nav a:hover{color:#f37c21;}
+        .login-btn,.logout-btn{
+            background:#f37c21;
+            color:#fff;
+            padding:8px 18px;
+            border-radius:6px;
+            text-decoration:none;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .logout-btn{
+            background: #999;
+        }
+        .logout-btn:hover{
+            background: #777;
+        }
+        .container{
+            max-width:1200px;
+            margin:100px auto 50px;
+            padding:0 20px;
+        }
+        .banner{
+            background:rgba(255,255,255,0.75);
+            text-align:center;
+            padding:60px 20px;
+            border-radius:12px;
+            margin-bottom:50px;
+        }
+        .banner h1{font-size:42px;margin-bottom:20px;color:#222;}
+        .banner p{font-size:18px;color:#555;}
+        .preview-box{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px;
+        }
+        .preview-card{
+            background:rgba(255,255,255,0.75);
+            padding:30px;
+            border-radius:16px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.08);
+            transition:transform 0.3s ease;
+        }
+        .preview-card:hover{transform:translateY(-6px);}
+        .preview-card h3{
+            font-size:22px;
+            margin-bottom:15px;
+            color:#222;
+        }
+        .preview-card p{
+            line-height:1.7;
+            color:#555;
+            margin-bottom:20px;
+        }
+        .preview-card a{
+            display:inline-block;
+            padding:8px 20px;
+            background:#f37c21;
+            color:#fff;
+            text-decoration:none;
+            border-radius:6px;
+        }
+        .preview-card a:hover{background:#e06c00;}
+        .footer{
+            text-align:center;
+            padding:25px;
+            background:#222;
+            color:#ccc;
+            font-size:14px;
+            margin-top:50px;
+        }
+        /* 弹窗样式 */
+        .modal{
+            display:none;
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+            z-index:1000;
+            align-items:center;
+            justify-content:center;
+        }
+        .modal-content{
+            background:#fff;
+            padding:30px;
+            border-radius:12px;
+            width:90%;
+            max-width:400px;
+            box-shadow:0 4px 20px rgba(0,0,0,0.1);
+        }
+        .modal-content h3{
+            text-align:center;
+            margin-bottom:20px;
+            color:#222;
+        }
+        .modal-close{
+            float:right;
+            cursor:pointer;
+            font-size:20px;
+            color:#999;
+        }
+        .form-item{
+            margin-bottom:15px;
+        }
+        .form-item label{
+            display:block;
+            margin-bottom:5px;
+            font-size:14px;
+        }
+        .form-item input{
+            width:100%;
+            padding:10px;
+            border:1px solid #ddd;
+            border-radius:6px;
+            font-size:14px;
+        }
+        .modal-btn{
+            width:100%;
+            padding:10px;
+            background:#f37c21;
+            color:#fff;
+            border:none;
+            border-radius:6px;
+            font-size:16px;
+            cursor:pointer;
+        }
+        .modal-btn:hover{background:#e06c00;}
+        .switch-tip{
+            text-align:center;
+            margin-top:15px;
+            font-size:14px;
+        }
+        .switch-tip a{
+            color:#f37c21;
+            text-decoration:none;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <!-- 纯色不透明背景LOGO，无图片 -->
+        <div class="logo">果果有限公司</div>
+        <div class="nav-menu">
+            <a href=" ">首页</a >
+            <a href="javascript:checkLogin('products.html')">水果品类</a >
+            <a href="javascript:checkLogin('history.html')">公司历程</a >
+            <a href="javascript:checkLogin('team.html')">团队风采</a >
+            <a href="javascript:checkLogin('service.html')">服务体系</a >
+            <a href="javascript:checkLogin('reviews.html')">客户评价</a >
+            <a href="javascript:checkLogin('contact.html')">联系我们</a >
+            <!-- 登录/退出按钮动态切换 -->
+            <button class="login-btn" id="loginBtn" onclick="showLoginModal()">登录/注册</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="banner">
+            <h1>欢迎来到果果有限公司</h1>
+            <p>新鲜好水果，品质有保障，用心服务每一位客户</p >
+        </div>
+
+        <div class="preview-box">
+            <div class="preview-card">
+                <h3>水果品类</h3>
+                <p>汇集各类新鲜水果，产地直供，品类丰富，口感纯正。</p >
+                <a href="javascript:checkLogin('products.html')">立即查看</a >
+            </div>
+            <div class="preview-card">
+                <h3>公司历程</h3>
+                <p>见证企业发展之路，坚守初心，稳步前行，打造优质生鲜品牌。</p >
+                <a href="javascript:checkLogin('history.html')">立即查看</a >
+            </div>
+            <div class="preview-card">
+                <h3>团队风采</h3>
+                <p>专业靠谱的服务团队，分工明确，竭诚为广大客户服务。</p >
+                <a href="javascript:checkLogin('team.html')">立即查看</a >
+            </div>
+            <div class="preview-card">
+                <h3>服务体系</h3>
+                <p>完善的全流程服务，售前、售中、售后一站式贴心保障。</p >
+                <a href="javascript:checkLogin('service.html')">立即查看</a >
+            </div>
+            <div class="preview-card">
+                <h3>客户评价</h3>
+                <p>来自上千位顾客的真实反馈，口碑见证我们的品质与服务。</p >
+                <a href="javascript:checkLogin('reviews.html')">立即查看</a >
+            </div>
+            <div class="preview-card">
+                <h3>联系我们</h3>
+                <p>如有采购、合作、咨询需求，欢迎随时留言或致电沟通。</p >
+                <a href="javascript:checkLogin('contact.html')">立即查看</a >
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 果果有限公司 版权所有
+    </div>
+
+    <!-- 登录弹窗 -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h3>登录</h3>
+            <div class="form-item">
+                <label>用户名</label>
+                <input type="text" id="loginUser" placeholder="请输入用户名">
+            </div>
+            <div class="form-item">
+                <label>密码</label>
+                <input type="password" id="loginPwd" placeholder="请输入密码">
+            </div>
+            <button class="modal-btn" onclick="login()">登录</button>
+            <div class="switch-tip">
+                还没有账号？<a href="javascript:showRegisterModal()">立即注册</a >
+            </div>
+        </div>
+    </div>
+
+    <!-- 注册弹窗 -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h3>注册</h3>
+            <div class="form-item">
+                <label>设置用户名</label>
+                <input type="text" id="regUser" placeholder="请设置用户名">
+            </div>
+            <div class="form-item">
+                <label>设置密码</label>
+                <input type="password" id="regPwd" placeholder="请设置密码">
+            </div>
+            <div class="form-item">
+                <label>确认密码</label>
+                <input type="password" id="regPwd2" placeholder="请再次输入密码">
+            </div>
+            <button class="modal-btn" onclick="register()">注册</button>
+            <div class="switch-tip">
+                已有账号？<a href="javascript:showLoginModal()">立即登录</a >
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 检查登录状态，未登录禁止访问子页面
+        function checkLogin(page) {
+            const isLogin = localStorage.getItem('isLogin');
+            if(isLogin === 'true'){
+                window.location.href = page;
+            }else{
+                alert('请先登录后再访问其他页面');
+                showLoginModal();
+            }
+        }
+
+        // 显示登录弹窗
+        function showLoginModal() {
+            document.getElementById('loginModal').style.display = 'flex';
+            document.getElementById('registerModal').style.display = 'none';
+        }
+
+        // 显示注册弹窗
+        function showRegisterModal() {
+            document.getElementById('registerModal').style.display = 'flex';
+            document.getElementById('loginModal').style.display = 'none';
+        }
+
+        // 关闭弹窗
+        function closeModal() {
+            document.getElementById('loginModal').style.display = 'none';
+            document.getElementById('registerModal').style.display = 'none';
+        }
+
+        // 注册账号
+        function register() {
+            const user = document.getElementById('regUser').value.trim();
+            const pwd = document.getElementById('regPwd').value.trim();
+            const pwd2 = document.getElementById('regPwd2').value.trim();
+
+            if(!user || !pwd || !pwd2){
+                alert('请填写完整信息');
+                return;
+            }
+            if(pwd !== pwd2){
+                alert('两次密码不一致');
+                return;
+            }
+            if(localStorage.getItem(user)){
+                alert('用户名已存在，请换一个');
+                return;
+            }
+            localStorage.setItem(user, pwd);
+            alert('注册成功！请登录');
+            showLoginModal();
+        }
+
+        // 登录
+        function login() {
+            const user = document.getElementById('loginUser').value.trim();
+            const pwd = document.getElementById('loginPwd').value.trim();
+
+            if(!user || !pwd){
+                alert('请输入用户名和密码');
+                return;
+            }
+            const savedPwd = localStorage.getItem(user);
+            if(!savedPwd){
+                alert('用户名不存在，请先注册');
+                return;
+            }
+            if(savedPwd !== pwd){
+                alert('密码错误');
+                return;
+            }
+            localStorage.setItem('isLogin', 'true');
+            alert('登录成功！');
+            closeModal();
+            // 切换为退出按钮
+            const btn = document.getElementById('loginBtn');
+            btn.innerText = '退出登录';
+            btn.className = 'logout-btn';
+            btn.onclick = logout;
+        }
+
+        // 退出登录 新增功能
+        function logout(){
+            if(confirm('确定要退出登录吗？')){
+                localStorage.removeItem('isLogin');
+                alert('已退出登录');
+                // 切换回登录按钮
+                const btn = document.getElementById('loginBtn');
+                btn.innerText = '登录/注册';
+                btn.className = 'login-btn';
+                btn.onclick = showLoginModal;
+            }
+        }
+
+        // 页面加载初始化按钮状态
+        window.onload = function() {
+            if(localStorage.getItem('isLogin') === 'true'){
+                const btn = document.getElementById('loginBtn');
+                btn.innerText = '退出登录';
+                btn.className = 'logout-btn';
+                btn.onclick = logout;
+            }
+        }
+    </script>
+</body>
+</html>
